@@ -1,0 +1,19 @@
+ai:
+  model: "mimo-7b-reasoning"
+  base_url: "https://api.mimo.xiaomi.com/v1"
+  max_tokens: 8192
+  temperature: 0.1
+
+analysis:
+  frameworks: [csrd, eu_taxonomy, tcfd, cdp, gri, sasb, paris_agreement]
+  max_concurrent: 10
+  deep_analysis_steps: 10
+
+monitoring:
+  enabled: true
+  interval_hours: 24
+  alert_threshold: 0.7
+
+reporting:
+  formats: [json, markdown, pdf]
+  output_dir: "./reports"
